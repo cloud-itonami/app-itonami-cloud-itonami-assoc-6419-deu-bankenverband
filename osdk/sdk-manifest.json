@@ -1,0 +1,82 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-assoc-64-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiAssoc6419DeuBa",
+  "ontologySha256": "9a78c03de230aea261b3d41a8a4c2519d9926575eb3f561c18716e6ad931c4b4",
+  "ontologyMetadataSha256": "573cdf1ae2a76c1ca38bac41b6aa5ab7695048dfc6bab993318c40bff72f16be",
+  "sdkTreeSha256": "72b413f757766f5dc54b9502f3a1f9a53ce155c06971db95b0abe8c2355a3c90",
+  "fileCount": 18,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "0d61f8d526e60228cea34bce5f2ca217e73c404f8e9af3801956f14f13cf6553"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "99b8de77d51b2fdb439e981f9d6d33fc177120f39e7dc2ab5ad8e7fdacd197de"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "2e03f3525bd493ad65967c17f90f8aedb3d5fa68a933061df16ce32601fefe7e"
+    },
+    {
+      "path": "sdk/ontology/actions/flagComplianceViolation.ts",
+      "sha256": "37bab4751b790274fca33913078e2028420c78272ee02b0ae2e1d565c5fe1248"
+    },
+    {
+      "path": "sdk/ontology/actions/recordMemberBankJoining.ts",
+      "sha256": "2afa19537879d8649ff01c5ffe4fbffbcd6e2747f713ee7e41844e81860c5156"
+    },
+    {
+      "path": "sdk/ontology/actions/registerBankenverbandRule.ts",
+      "sha256": "4e1f718113baba1145ae5954acc29702f218efa964783c2a788322bb99dcb8b1"
+    },
+    {
+      "path": "sdk/ontology/actions/scoreStandardAlignment.ts",
+      "sha256": "46f9d32b6735fce1e2da2e7e088f5a3d194f454b5d015ac205feec62abb9c6f6"
+    },
+    {
+      "path": "sdk/ontology/actions/updateRuleRevisionStatus.ts",
+      "sha256": "fc1bf593b6a526344f8556ee608017c8306974487e41df9b8923921e47a8bd29"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "92787ddb1e971b99303aadd5749cd0e7c6141af48cc03362730ad001a500e651"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "9cb0f0d9ea949cf81965e92590702dceea6d1413a57a4893e42bcc32c45e8d79"
+    },
+    {
+      "path": "sdk/ontology/objects/BankenverbandComplianceObligation.ts",
+      "sha256": "6ce46e3cc40220b9f80a0bdd460e256d02341e9c13752b6136fe4ca14837c229"
+    },
+    {
+      "path": "sdk/ontology/objects/BankenverbandGovernanceBody.ts",
+      "sha256": "d9121e9ef91a704ea91ab6a14cd3afaca6e7c2d5e77edd73bf876a8d27835d95"
+    },
+    {
+      "path": "sdk/ontology/objects/BankenverbandMemberBank.ts",
+      "sha256": "235f164477ec4b5c1d00594569b6b9532af9f2467a55493a49f8844909f7c859"
+    },
+    {
+      "path": "sdk/ontology/objects/BankenverbandRegulatoryStandard.ts",
+      "sha256": "436742cff24282d5175dc6a4a7d74150b92a5bf129f480ba42af1f667402dca6"
+    },
+    {
+      "path": "sdk/ontology/objects/BankenverbandRule.ts",
+      "sha256": "eec6223a028ef8d4faa64b5b7572e7f97a210cff8a69e4a7025929894b2da9a8"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
