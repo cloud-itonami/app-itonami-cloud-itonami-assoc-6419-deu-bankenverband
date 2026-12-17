@@ -1,21 +1,16 @@
-export {
-  flagComplianceViolation,
-  recordMemberBankJoining,
-  registerBankenverbandRule,
-  scoreStandardAlignment,
-  updateRuleRevisionStatus,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  BankenverbandComplianceObligation,
-  BankenverbandGovernanceBody,
-  BankenverbandMemberBank,
-  BankenverbandRegulatoryStandard,
-  BankenverbandRule,
+  Assoc6419DeuBankenverbandConceptNode,
+  Assoc6419DeuBankenverbandCrosswalkEdge,
+  Assoc6419DeuBankenverbandReceipt,
+  Assoc6419DeuBankenverbandSchemeEntry,
+  RepositoryAnchor,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
