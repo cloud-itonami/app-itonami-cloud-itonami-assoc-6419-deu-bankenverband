@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { BankenverbandRule } from './BankenverbandRule.js';
+import type { Assoc6419DeuBankenverbandSchemeEntry } from './Assoc6419DeuBankenverbandSchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,32 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace BankenverbandRegulatoryStandard {
+export namespace Assoc6419DeuBankenverbandReceipt {
   export type PropertyKeys =
-    | 'alignmentScore'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isMandatory'
-    | 'issuingAuthority'
-    | 'jurisdiction'
-    | 'standardCode'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly alignedRule: $SingleLinkAccessor<BankenverbandRule>;
+    readonly schemeEntry: $SingleLinkAccessor<Assoc6419DeuBankenverbandSchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AlignmentScore'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly alignmentScore: $PropType['double'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -56,12 +58,6 @@ export namespace BankenverbandRegulatoryStandard {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -74,27 +70,39 @@ export namespace BankenverbandRegulatoryStandard {
     /**
      *   property status: active
      *
-     *   display name: 'IsMandatory'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isMandatory: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IssuingAuthority'
+     *   display name: 'ReceiptId'
      */
-    readonly issuingAuthority: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'Jurisdiction'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly jurisdiction: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'StandardCode'
+     *   display name: 'RootCid'
      */
-    readonly standardCode: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,41 +115,47 @@ export namespace BankenverbandRegulatoryStandard {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
   export interface ObjectSet extends $ObjectSet<
-    BankenverbandRegulatoryStandard,
-    BankenverbandRegulatoryStandard.ObjectSet
+    Assoc6419DeuBankenverbandReceipt,
+    Assoc6419DeuBankenverbandReceipt.ObjectSet
   > {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof BankenverbandRegulatoryStandard.Props = keyof BankenverbandRegulatoryStandard.Props,
-  > = $Osdk.Instance<BankenverbandRegulatoryStandard, OPTIONS, K>;
+    K extends keyof Assoc6419DeuBankenverbandReceipt.Props = keyof Assoc6419DeuBankenverbandReceipt.Props,
+  > = $Osdk.Instance<Assoc6419DeuBankenverbandReceipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof BankenverbandRegulatoryStandard.Props = keyof BankenverbandRegulatoryStandard.Props,
+    K extends keyof Assoc6419DeuBankenverbandReceipt.Props = keyof Assoc6419DeuBankenverbandReceipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface BankenverbandRegulatoryStandard extends $ObjectTypeDefinition {
+export interface Assoc6419DeuBankenverbandReceipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'BankenverbandRegulatoryStandard';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Assoc6419DeuBankenverbandReceipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: BankenverbandRegulatoryStandard.ObjectSet;
-    props: BankenverbandRegulatoryStandard.Props;
-    linksType: BankenverbandRegulatoryStandard.Links;
-    strictProps: BankenverbandRegulatoryStandard.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'BankenverbandRegulatoryStandard';
-    description: 'An external regulatory standard (e.g., Basel, EBA, or BaFin circular) that the Bankenverband aligns its self-regulatory rules against.';
-    displayName: 'Regulatory Standard';
+    objectSet: Assoc6419DeuBankenverbandReceipt.ObjectSet;
+    props: Assoc6419DeuBankenverbandReceipt.Props;
+    linksType: Assoc6419DeuBankenverbandReceipt.Links;
+    strictProps: Assoc6419DeuBankenverbandReceipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Assoc6419DeuBankenverbandReceipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ASSOC-6419-DEU-BANKENVERBAND.';
+    displayName: 'ASSOC-6419-DEU-BANKENVERBAND Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -149,24 +163,24 @@ export interface BankenverbandRegulatoryStandard extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      alignedRule: $ObjectMetadata.Link<BankenverbandRule, false>;
+      schemeEntry: $ObjectMetadata.Link<Assoc6419DeuBankenverbandSchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AlignmentScore'
+       *   display name: 'CanonicalTargetId'
        */
-      alignmentScore: $PropertyDef<'double', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -182,12 +196,6 @@ export interface BankenverbandRegulatoryStandard extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -200,27 +208,39 @@ export interface BankenverbandRegulatoryStandard extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsMandatory'
+       *   display name: 'OntologyVerificationState'
        */
-      isMandatory: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IssuingAuthority'
+       *   display name: 'ReceiptId'
        */
-      issuingAuthority: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Jurisdiction'
+       *   display name: 'RepositoryAnchorId'
        */
-      jurisdiction: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'StandardCode'
+       *   display name: 'RootCid'
        */
-      standardCode: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -233,24 +253,30 @@ export interface BankenverbandRegulatoryStandard extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.BankenverbandRegulatoryStandard';
+    rid: 'ri.Assoc6419DeuBankenverbandReceipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const BankenverbandRegulatoryStandard = {
+export const Assoc6419DeuBankenverbandReceipt = {
   type: 'object',
-  apiName: 'BankenverbandRegulatoryStandard',
+  apiName: 'Assoc6419DeuBankenverbandReceipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.BankenverbandRegulatoryStandard',
+    rid: 'ri.Assoc6419DeuBankenverbandReceipt',
   },
-} satisfies BankenverbandRegulatoryStandard & {
+} satisfies Assoc6419DeuBankenverbandReceipt & {
   internalDoNotUseMetadata: { rid: string };
-} as BankenverbandRegulatoryStandard;
+} as Assoc6419DeuBankenverbandReceipt;
